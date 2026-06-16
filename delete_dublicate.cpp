@@ -1,11 +1,11 @@
 #include <set>
 #include <vector>
+#include <algorithm>
 #include "delete_dublicate.h"
+#include "sorting.h"
 
-std::set<int> delete_dublicate(std::vector<int>& vec) {
-	std::set<int> unique;
-	for (auto i = 0; i < vec.size(); i++) {
-		unique.insert(vec[i]);
-	}
-	return unique;
+void delete_dublicate(std::vector<int>& vec) {
+	sorting(vec);
+	auto last = std::unique(vec.begin(), vec.end());
+	vec.erase(last, vec.end());
 }

@@ -1,4 +1,4 @@
 #pragma once
 #include <vector>
 
-void prime_num(std::vector<int>& vec);
+std::vector<int> prime_num(std::vector<int>& vec);
